@@ -1,23 +1,25 @@
 [
   {
     "resource": "十一表情包",
-    "version": "1.0.0",
-    "filename": "shiyi-stickers-v1.0.0.zip",
+    "version": "1.1.0",
+    "filename": "shiyi-stickers-v1.1.0.zip",
     "kind": "sticker_zip",
-    "bytes": 4609262,
-    "sha256": "35cfedf6b5783f91126d2ae2536b1cb5dcc15487171924feda0d77945d658940",
-    "url": "https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.0.0/shiyi-stickers-v1.0.0.zip",
-    "description_revision": null
+    "bytes": 13479172,
+    "sha256": "630432fa59ec970bb9dc7799ca6a4a9adad9972447814a8f150885c5507239e8",
+    "url": "https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.1.0/shiyi-stickers-v1.1.0.zip",
+    "description_revision": "2026-12-18",
+    "source_version": "0.6.2"
   },
   {
     "resource": "十一表情包",
-    "version": "1.0.0",
-    "filename": "shiyi-stickers-quickstart-v1.0.0.txt",
+    "version": "1.1.0",
+    "filename": "shiyi-stickers-quickstart-v1.1.0.txt",
     "kind": "sticker_txt",
-    "bytes": 2843,
-    "sha256": "96bda4055dcffee381def1422f8ada96383038922de2adfdd33367ed7fdaebc3",
-    "url": "https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.0.0/shiyi-stickers-quickstart-v1.0.0.txt",
-    "description_revision": "2026-10-04"
+    "bytes": 4676,
+    "sha256": "2b75e7dd5e191e514eca3e0a2a26ba9efeed5935fa520a08dcb15963d6e0b56b",
+    "url": "https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.1.0/shiyi-stickers-quickstart-v1.1.0.txt",
+    "description_revision": "2026-12-18",
+    "source_version": "0.6.2"
   },
   {
     "resource": "十一动态宠物",

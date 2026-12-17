@@ -1,0 +1,16 @@
+{
+  "id": "shiyi-caption-context-v2",
+  "account": "erjiu",
+  "status": "confirmed",
+  "source": "user_confirmed",
+  "confirmed_on": "2026-12-18",
+  "confirmation": "用户确认「十一和二舅」系列表情包沿用《十一家的二舅》首套八枚修正版的圆笔手写字和三种字幕用色。笔画修饰和猫咪细节逐句决定。",
+  "lettering": "圆笔手写字",
+  "ink": "#352B27",
+  "outline": "#FFFCF4",
+  "outline_style": "单层贴形细边",
+  "accent": "#F3A642",
+  "accent_usage": "只点缀猫耳、爪子、尾巴、小鱼等局部，可留白。道具保留原色。",
+  "reference_in_skill": "assets/style/erjiu-caption-approved.png",
+  "reference_sha256": "d1708777e6d0c424b1d35f7889b9ce6aeb2db33bcefe11824f494cab24555789"
+}

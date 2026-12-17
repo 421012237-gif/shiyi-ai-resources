@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "style_id": "shiyi-approved-white-couple-v1",
+  "display_name": "十一表情包·白头纱与本人白衣标准画风",
+  "status": "owner_reaffirmed_original_examples_not_model_determinism",
+  "confirmation": "用户明确指定老婆白头纱套和本人白衣套为同一标准画风；黑胜粉仅是两张候选比较，不是换服装命令。",
+  "references": [
+    {
+      "file": "approved-detail.png",
+      "role": "wife_white_style",
+      "sha256": "711268af11a441540d4f1c12d292d7807886b0142eb47fb01cc1b87978b6c86c",
+      "bytes": 2198665,
+      "use": "Original approved wife-white-veil drawing language. Rendering authority only; not a mandate to copy her face, veil or white outfit."
+    },
+    {
+      "file": "approved-male-white-shrug.png",
+      "role": "male_white_style",
+      "sha256": "35396a39b1b2b7b044013f9eb110b5d31f995a98b49a6582dacfb34f15ecc9f4",
+      "bytes": 499664,
+      "use": "Exact original 真拿你没办法 from the approved white-clothed male set: proportion, expressive hands/shoulders, hair, glasses, clothing and drawn shading."
+    },
+    {
+      "file": "approved-male-white-call.png",
+      "role": "male_white_action_style",
+      "sha256": "109a744b016469f06b741fc6b7ee79ea50170cc1aedfe9ea1b7ded74a1b62e76",
+      "bytes": 1866349,
+      "use": "Exact original 老婆吖～ keyframes. Constrains expression/action, lettering and linework to the same two approved sets. Do not copy the identity or words into unrelated clients."
+    }
+  ],
+  "default_generation_roles": [
+    "wife_white_style",
+    "male_white_style",
+    "male_white_action_style"
+  ],
+  "owner_face_examples": [
+    {"file":"face-examples/owner-face-master.png","role":"owner_face_master","sha256":"4ae5f0ce903587a037fe664c40c5533fa7f1e74175ee3d549083974552092b26"},
+    {"file":"face-examples/owner-face-yes.png","role":"owner_face_yes","sha256":"72605215effe42f1b23b68cc3b1ca0c0640848191de182d9c846e444ac855c6d"},
+    {"file":"face-examples/owner-face-laugh.png","role":"owner_face_laugh","sha256":"f122a0b30c990ea916be2f18a5358d56fa94753d169c63ea5e17085e0f99ad3b"},
+    {"file":"face-examples/owner-face-reluctant.png","role":"owner_face_reluctant","sha256":"510fdeb092b84c66daf1718f9f89fd9b461d557a25ea537583708415c629f03f"}
+  ],
+  "style_gate": {
+    "required_reference_files": [
+      "approved-detail.png",
+      "approved-male-white-shrug.png",
+      "approved-male-white-call.png"
+    ],
+    "first_master": "Reuse the approved master for the same identity and look. For a new person or an authorized wardrobe change prepare one caption-free single-frame bust as production_reference. Compare the face at equal visible size with the drawing standards and the subject before expanding it into actions. Continue without an intermediate customer approval.",
+    "comparison": "At the single final review compare directly with all three original assets of the wife-white and male-white sets at comparable visible head sizes. Integrity, matching clothing color, white outlines or technical export are not aesthetic approval.",
+    "required_review_checks": [
+      "no_caption_single_frame",
+      "wife_white_compared",
+      "male_white_shrug_compared",
+      "male_white_call_compared",
+      "source_clothing_preserved",
+      "natural_head_body_ratio",
+      "meaningful_bust_depth",
+      "natural_neck_shoulder_relation",
+      "balanced_head_shoulder_scale",
+      "abstraction_level_matched",
+      "single_rendering_world",
+      "illustrated_rendering",
+      "thumbnail_readability",
+      "rejected_candidates_excluded"
+    ],
+    "composition_warnings": [
+      "Match actual face/head/neck/shoulder/torso relationships in the approved examples; numerical ratios are warnings, not authority over those originals.",
+      "Hand and shoulder gestures support an expressive character; do not turn it into a generic posed portrait.",
+      "Outfit follows the approved identity/source. Black-over-pink feedback cannot recolor the owner or all characters. Reuse the owner's approved white-outfit identity, do not replace it with a black-shirt remake."
+    ],
+    "hard_failures": [
+      "Uses any owner-rejected black-butterfly, pink-vest, black-shirt male or unapproved derived image as a rendering/identity master.",
+      "Interprets a local black-versus-pink preference as a new wardrobe mandate.",
+      "Substitutes AI-retouched portrait rendering, semi-photographic skin/texture, plastic 3D or generic beautified faces for the exact approved language.",
+      "Claims consistency based only on white keylines, color, hairstyle or fine detail.",
+      "Regenerates an already approved character/outfit solely to claim a new style lock.",
+      "Overrides the approved originals with the agent's idea of more premium, realistic or beautiful.",
+      "Automatically fills visual passed because reference hashes match or files export."
+    ]
+  },
+  "superseded_default_references": [
+    "original24-greeting.png",
+    "original24-overview.jpg"
+  ],
+  "superseded_reference_rule": "Historical samples are not active generation/style authority. These two owner-selected white sets supersede conflicting legacy defaults.",
+  "customer_supplies_style_reference": false,
+  "customer_photo_role": "Identity, clothing and accessories only; never rendering authority.",
+  "authorization_scope": "Owner-local style reference use. Added male originals do not grant public redistribution, endorsement or transfer of private character details.",
+  "public_distribution_of_added_samples": "not-authorized-by-this-local-update",
+  "guarantee": "Locks the approved visual standard, original inputs and acceptance conditions, not model weights or deterministic zero-drift output. No newly generated artwork has been style-accepted by this configuration update."
+}

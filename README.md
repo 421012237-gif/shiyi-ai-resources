@@ -8,7 +8,7 @@
 
 | 项目 | 能做什么 | 版本与状态 | 从这里开始 |
 | --- | --- | --- | --- |
-| **十一表情包** | 制作人物漫画聊天表情、按编号返修、导出 GIF | **v1.0.0**；已有本机制作记录 | [先读教程](docs/十一表情包.md) · [下载完整包](https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.0.0/shiyi-stickers-v1.0.0.zip) |
+| **十一表情包** | 制作人物漫画聊天表情、按编号返修、导出 GIF | **v1.1.0**；整理自本机0.6.2，含参考输入与字幕更新 | [先读教程](docs/十一表情包.md) · [下载完整包](https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.1.0/shiyi-stickers-v1.1.0.zip) |
 | **十一动态宠物** | 查看授权人物演示，尝试制作人物动态宠物 | **v1.0.0**；新照片完整动画仍在打磨 | [先读教程](docs/十一动态宠物.md) · [下载安装包](https://github.com/421012237-gif/shiyi-ai-resources/releases/download/pets-v1.0.0/shiyi-pet-v1.0.0.zip) |
 
 [飞书知识库](https://m1egimm0cix.feishu.cn/wiki/WXoHwvxv3icBH5kUq4gcQeKonXe) · [安装与常见问题](docs/安装与常见问题.md) · [更新记录](CHANGELOG.md)
@@ -19,8 +19,8 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| [快速开始 TXT](https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.0.0/shiyi-stickers-quickstart-v1.0.0.txt) | 安装与首次制作说明，先读；可保存到电脑 |
-| [完整制作包 ZIP](https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.0.0/shiyi-stickers-v1.0.0.zip) | 制作必需，解压后保留整个 `character-sticker-studio` 文件夹 |
+| [快速开始 TXT](https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.1.0/shiyi-stickers-quickstart-v1.1.0.txt) | 安装与首次制作说明，先读；可保存到电脑 |
+| [完整制作包 ZIP](https://github.com/421012237-gif/shiyi-ai-resources/releases/download/stickers-v1.1.0/shiyi-stickers-v1.1.0.zip) | 制作必需，解压后保留整个 `character-sticker-studio` 文件夹 |
 
 **第一次使用：** 下载并解压 → 在 Codex 打开文件夹 → 按教程安装 → 上传授权照片并说明表情、文字和数量 → 检查成品与返修。[查看具体步骤](docs/十一表情包.md)
 
@@ -32,7 +32,7 @@
 | --- | --- | --- | --- |
 | ![憋笑失败](assets/stickers/white-veil/01.gif) | ![白眼](assets/stickers/white-veil/02.gif) | ![疯狂点头](assets/stickers/white-veil/10.gif) | ![困到断片](assets/stickers/white-veil/12.gif) |
 
-[查看白色头纱全部 12 款动图](docs/白色头纱案例.md)。案例沿用已有授权的 AI 辅助漫画作品，供查看人物、头纱和动作效果；具体生成结果仍需检查和返修。使用范围以包内说明为准。[查看制作源文件](https://github.com/421012237-gif/say01/blob/main/skills/character-sticker-studio/SKILL.md)
+[查看白色头纱全部 12 款动图](docs/白色头纱案例.md)。案例沿用已有授权的 AI 辅助漫画作品，供查看人物、头纱和动作效果；具体生成结果仍需检查和返修。使用范围以包内说明为准。[查看制作源文件](skills/character-sticker-studio/SKILL.md)
 
 ## 十一动态宠物
 
@@ -55,8 +55,8 @@
 
 ## 更新与帮助
 
-**最近更新：** 2026.10.04 建立 GitHub 下载入口。表情包采用已公开完整 v1.0.0；动态宠物沿用飞书当前 v1.0.0。飞书表情包仍是 v0.4.0，两处以各自标明的版本为准。
+**最近更新：** 2026.12.18，十一表情包更新为GitHub发行版 **v1.1.0**，整理自本机技能 **0.6.2**。新增三种绘图参考输入、逐句字幕设计与使用者项目内的反馈复用，保留连续制作、末端一次集中验收及三文件交付。白色头纱12款案例沿用。动态宠物安装包仍为v1.0.0。飞书与GitHub按各自标明的版本和发布日期使用。
 
-更新时主动下载新版，先保留旧版和已有作品。完整 ZIP 发布在 [Releases（版本下载区）](https://github.com/421012237-gif/shiyi-ai-resources/releases)；点击本页文件链接即可。绿色 Code → Download ZIP 下载的是资源库说明，安装 Skill 请使用上面的项目安装包。
+更新时主动下载新版，先保留旧版和已有作品。完整 ZIP 发布在 [Releases（版本下载区）](https://github.com/421012237-gif/shiyi-ai-resources/releases)；点击本页文件链接即可。绿色 Code → Download ZIP 下载整个仓库（含说明、案例和源码）；首次安装请直接使用上面的项目安装包。
 
 **遇到问题：** 先在当前 AI 对话发送“我用___软件，版本___，卡在___步，报错___，希望得到___”。也可 [提交 GitHub 问题](https://github.com/421012237-gif/shiyi-ai-resources/issues/new/choose)，公开反馈前隐去私人信息。

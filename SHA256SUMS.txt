@@ -1,5 +1,5 @@
-35cfedf6b5783f91126d2ae2536b1cb5dcc15487171924feda0d77945d658940  shiyi-stickers-v1.0.0.zip
-96bda4055dcffee381def1422f8ada96383038922de2adfdd33367ed7fdaebc3  shiyi-stickers-quickstart-v1.0.0.txt
+630432fa59ec970bb9dc7799ca6a4a9adad9972447814a8f150885c5507239e8  shiyi-stickers-v1.1.0.zip
+2b75e7dd5e191e514eca3e0a2a26ba9efeed5935fa520a08dcb15963d6e0b56b  shiyi-stickers-quickstart-v1.1.0.txt
 382d3d8362993727ae0636a0979dc337864855996b197f43d5600ca679aec94b  shiyi-pet-v1.0.0.zip
 86495fd171f3f68be8d148ff4b1729552669d38a24b618a8ecffca6918dd9aa3  shiyi-pet-quickstart-v1.0.0.txt
 24fbfdae16f753b95908dac87942738803332c81e9a7b2bbcb119d7d6b280e13  shiyi-pet-demo-v1.0.0.zip
